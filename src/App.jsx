@@ -1,5 +1,5 @@
 import React from 'react';
-import { ProductList } from './components/ProductInfo';
+import { ProductList } from './components/ProductCard';
 import './App.css';
 
 export default function App() {

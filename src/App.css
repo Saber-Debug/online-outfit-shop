@@ -20,8 +20,8 @@
 }
 
 .fashion-section {
-  background-color: #fffbeb;
-  border: 1px solid #fde68a;
+  background-color: #f4f6f9;
+  border: 1px solid #e2e8f0;
   border-radius: 12px;
   padding: 24px;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
@@ -40,8 +40,8 @@
 }
 
 .fashion-card {
-  background-color: #fff7ed;
-  border: 1px solid #fed7aa;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
   border-radius: 12px;
   overflow: hidden;
   display: flex;
